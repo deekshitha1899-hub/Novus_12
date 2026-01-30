@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  background: #f6fbff;
+  color: #1f2d3d;
+}
+.navbar {
+  background: white;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+nav a {
+  margin-left: 30px;
+  color: #555;
+  text-decoration: none;
+}
+nav a.active {
+  color: #2b7de9;
+  border-bottom: 2px solid #2b7de9;
+}
+.wrapper {
+  text-align: center;
+  padding: 50px 20px;
+}
+.breadcrumb {
+  color: #8aa3b8;
+  margin-bottom: 20px;
+}
+h1 {
+  font-size: 34px;
+}
+.subtitle {
+  color: #667;
+  margin: 15px 0 40px;
+}
+.card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.calendar {
+  width: 45%;
+}
+.tabs span {
+  margin-right: 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.tabs .active {
+  color: #2b7de9;
+  font-weight: 600;
+}
+.month {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+.month button {
+  background: none;
+  border: none;
+  font-size: 20px;
+}
+.days, .dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+.days span {
+  font-size: 12px;
+  color: #888;
+}
+.dates span {
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.dates .today {
+  background: #eaf3ff;
+}
+.dates .selected {
+  background: #2b7de9;
+  color: white;
+}
+.time {
+  width: 55%;
+  text-align: left;
+}
+.time-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.timezone {
+  background: #eaf3ff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 30px 0;
+}
+.slots button {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #dbe6f3;
+  background: white;
+  cursor: pointer;
+}
+.slots .selected {
+  background: #2b7de9;
+  color: white;
+  border: none;
+}
+.confirm {
+  display: block;
+  margin-left: auto;
+  padding: 14px 30px;
+  border-radius: 12px;
+  border: none;
+  background: #2b7de9;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+footer {
+  margin-top: 50px;
+  text-align: center;
+  color: #888;
+  padding-bottom: 30px;
+}

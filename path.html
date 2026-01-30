@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Flowchart</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f9ff;
+}
+.wrapper {
+  text-align: center;
+}
+.node {
+  padding: 14px 34px;
+  border: 2px solid #2b7de9;
+  border-radius: 12px;
+  background: white;
+  font-weight: bold;
+}
+.main {
+  background: #2b7de9;
+  color: white;
+  cursor: pointer;
+}
+.node:hover{
+  background-color: #2b7de9;
+  color: white;
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="node main" onclick="showFlow()">Class 10</div>
+  <svg id="flow"
+       width="900"
+       height="220"
+       viewBox="0 0 900 220"
+       style="display:none; margin-top:20px;">
+    <line x1="450" y1="0" x2="450" y2="40"
+          stroke="#2b7de9" stroke-width="3"/>
+    <line x1="150" y1="40" x2="750" y2="40"
+          stroke="#2b7de9" stroke-width="3"/>
+    <line x1="150" y1="40" x2="150" y2="90" stroke="#2b7de9" stroke-width="2"/>
+    <line x1="300" y1="40" x2="300" y2="90" stroke="#2b7de9" stroke-width="2"/>
+    <line x1="450" y1="40" x2="450" y2="90" stroke="#2b7de9" stroke-width="2"/>
+    <line x1="600" y1="40" x2="600" y2="90" stroke="#2b7de9" stroke-width="2"/>
+    <line x1="750" y1="40" x2="750" y2="90" stroke="#2b7de9" stroke-width="2"/>
+    <foreignObject x="90" y="90" width="120" height="50">
+      <div class="node">MPC</div>
+    </foreignObject>
+    <foreignObject x="240" y="90" width="120" height="50">
+      <div class="node">BiPC</div>
+    </foreignObject>
+    <foreignObject x="390" y="90" width="120" height="50">
+      <div class="node">MEC</div>
+    </foreignObject>
+    <foreignObject x="540" y="90" width="120" height="50">
+      <div class="node">HEC</div>
+    </foreignObject>
+    <foreignObject x="690" y="90" width="120" height="50">
+      <div class="node">CEC</div>
+    </foreignObject>
+  </svg>
+</div>
+<script>
+function showFlow() {
+  document.getElementById("flow").style.display = "block";
+}
+</script>
+</body>
+</html>
